@@ -11,7 +11,7 @@ function AboutCard() {
             Hi Everyone, I am <span className="purple">Rajesh Kumar </span>
             from <span className="purple"> Firozabad, India.</span>
             <br />
-            I am currently employed as a software developer at AppBroda.
+            I am currently employed as a software developer at Times Network.
             <br />I have completed my <span className="purple">B. Tech. </span>
             from{' '}
             <span className="purple">

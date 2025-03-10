@@ -23,7 +23,7 @@ function Footer() {
           <ul className="footer-icons">
             <li className="social-icons">
               <a
-                href="https://github.com/RAJESH7500"
+                href="https://github.com/devrajeshkumar"
                 style={{ color: 'white' }}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -43,7 +43,7 @@ function Footer() {
             </li>
             <li className="social-icons">
               <a
-                href="https://www.linkedin.com/in/rajesh-kumar-1b41631b3/"
+                href="https://www.linkedin.com/in/rajesh-kumar-nit/"
                 style={{ color: 'white' }}
                 target="_blank"
                 rel="noopener noreferrer"
