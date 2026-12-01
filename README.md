@@ -20,9 +20,9 @@
 
 <h3 align="center">
     🔹
-    <a href="https://github.com/RAJESH7500/personal-portfolio/issues">Report Bug</a> &nbsp; &nbsp;
+    <a href="https://github.com/devrajeshkumar/personal-portfolio/issues">Report Bug</a> &nbsp; &nbsp;
     🔹
-    <a href="https://github.com/RAJESH7500/personal-portfolio/issues">Request Feature</a>
+    <a href="https://github.com/devrajeshkumar/personal-portfolio/issues">Request Feature</a>
 </h3>
 
 ## Built With
