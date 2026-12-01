@@ -31,18 +31,27 @@ My personal portfolio <a href="https://personal-portfolio-2psm.onrender.com" tar
 
 This project was built using these technologies.
 
-- React.js
-- Node.js
-- Express.js
-- CSS3
+- React.js (Create React App)
+- React Router
+- React-Bootstrap and Bootstrap 5
+- CSS3 with theme tokens
+- react-icons
+- typewriter-effect
+- react-pdf (resume viewer)
 - VsCode
 - Render
 
 ## Features
 
-**📖 Multi-Page Layout**
+**📖 Multi-Page Layout**: Home, About, Projects, Experience and Resume.
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+**🏠 Bento-style hero**: a modern landing section with a typing intro and quick links.
+
+**🌗 Dark and light theme**: a sun/moon toggle in the navbar. The choice is saved in local storage, and the first visit follows the system preference.
+
+**🗂 Projects grid**: live demo and source links for each project.
+
+**📄 Resume page**: view the resume in the browser, with a download link.
 
 **📱 Fully Responsive**
 
@@ -62,5 +71,8 @@ The page will reload if you make edits.
 
 ## Usage Instructions
 
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
+Most of your content lives in `src/data/portfolio.js`. It holds the profile, experience, education, projects and resume details, and each page reads from it. Edit that file to update the site.
+
+Components are in `/src/components/`. Theme colours are CSS variables in `src/style.css`, in the `:root, [data-theme='dark']` and `[data-theme='light']` blocks.
+
+To change the resume, replace `src/Assets/RAJESH_NITP.pdf`.
