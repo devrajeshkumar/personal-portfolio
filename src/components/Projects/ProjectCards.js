@@ -1,42 +1,45 @@
 import React from 'react';
 import Card from 'react-bootstrap/Card';
-import Button from 'react-bootstrap/Button';
+import { AiFillGithub } from 'react-icons/ai';
 import { CgWebsite } from 'react-icons/cg';
-import { BsGithub } from 'react-icons/bs';
 
-function ProjectCards({ title, imgPath, ghLink, description, demoLink }) {
+function ProjectCards({ title, image, description, tags, demoLink, githubLink }) {
   return (
-    <Card className="project-card-view">
-      <Card.Img
-        variant="top"
-        src={imgPath}
-        alt="card-img"
-        style={{ height: '300px' }}
-      />
-      <Card.Body>
-        <Card.Title>{title}</Card.Title>
-        <Card.Text style={{ textAlign: 'justify' }}>{description}</Card.Text>
-        <Button
-          variant="primary"
-          href={ghLink ? ghLink : '#'}
-          target="_blank"
-          disabled={ghLink ? false : true}
-        >
-          <BsGithub /> &nbsp; GitHub
-        </Button>
-        {'\n'}
-        {'\n'}
-        <Button
-          variant="primary"
-          href={demoLink}
-          target="_blank"
-          style={{ marginLeft: '10px' }}
-        >
-          <CgWebsite /> &nbsp;
-          {'View'}
-        </Button>
+    <Card className="glass-card project-card">
+      {image ? (
+        <Card.Img variant="top" src={image} alt={`${title} preview`} className="project-media" />
+      ) : (
+        <div className="project-placeholder" aria-hidden="true">
+          {title}
+        </div>
+      )}
+      <Card.Body className="project-body">
+        <Card.Title className="project-title">{title}</Card.Title>
+        <Card.Text className="project-description">{description}</Card.Text>
+        <div>
+          {tags.map((tag) => (
+            <span key={tag} className="chip">
+              {tag}
+            </span>
+          ))}
+        </div>
+        {(demoLink || githubLink) && (
+          <div className="project-actions">
+            {demoLink && (
+              <a href={demoLink} target="_blank" rel="noreferrer" className="btn-gradient">
+                <CgWebsite /> Live demo
+              </a>
+            )}
+            {githubLink && (
+              <a href={githubLink} target="_blank" rel="noreferrer" className="btn-ghost">
+                <AiFillGithub /> Source
+              </a>
+            )}
+          </div>
+        )}
       </Card.Body>
     </Card>
   );
 }
+
 export default ProjectCards;

@@ -8,24 +8,25 @@ import {
   SiMacos,
 } from 'react-icons/si';
 
+const tools = [
+  { name: 'macOS', icon: <SiMacos /> },
+  { name: 'VS Code', icon: <SiVisualstudiocode /> },
+  { name: 'Postman', icon: <SiPostman /> },
+  { name: 'Slack', icon: <SiSlack /> },
+  { name: 'Vercel', icon: <SiVercel /> },
+];
+
 function Toolstack() {
   return (
-    <Row style={{ justifyContent: 'center', paddingBottom: '50px' }}>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiMacos />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiVisualstudiocode />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiPostman />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiSlack />
-      </Col>
-      <Col xs={4} md={2} className="tech-icons">
-        <SiVercel />
-      </Col>
+    <Row className="g-4 justify-content-center">
+      {tools.map(({ name, icon }) => (
+        <Col key={name} xs={6} sm={4} md={2}>
+          <div className="glass-card tool-tile">
+            {icon}
+            <span>{name}</span>
+          </div>
+        </Col>
+      ))}
     </Row>
   );
 }

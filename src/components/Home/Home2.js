@@ -1,118 +1,73 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import myImg from '../../Assets/avatar.svg';
-import Tilt from 'react-parallax-tilt';
 import {
   AiFillGithub,
-  AiOutlineTwitter,
-  AiFillInstagram,
+  AiOutlineMail,
 } from 'react-icons/ai';
 import { FaLinkedinIn } from 'react-icons/fa';
+import { profile } from '../../data/portfolio';
 
 function Home2() {
   return (
-    <Container fluid className="home-about-section" id="about">
+    <Container fluid className="intro-section" id="about">
       <Container>
-        <Row>
-          <Col md={8} className="home-about-description">
-            <h1 style={{ fontSize: '2.6em' }}>
-              LET ME <span className="purple"> INTRODUCE </span> MYSELF
-            </h1>
-            <p className="home-about-body">
-              I fell in love with programming and I have at least learnt
-              something, I think… 🤷‍♂️
-              <br />
-              <br />I have working experience with modern programming languages
-              such as
-              <i>
-                <b className="purple"> C++, JavaScript, Python, Java</b>
-              </i>
-              <br />
-              <br />
-              My field of Interest's are
-              <i>
-                <b className="purple">
-                  {' '}
-                  Building & designing the web application with user friendly
-                  interface{' '}
-                </b>{' '}
-                and also have a passion of <b className="purple">Teaching</b>
-              </i>
-              <br />
-              <br />
-              Whenever possible, I also apply my passion for developing products
-              with <b className="purple">Node.js, Exress.js</b> and
-              <i>
-                <b className="purple">
-                  {' '}
-                  Modern Javascript Library and Frameworks
-                </b>
-              </i>
-              &nbsp; like
-              <i>
-                <b className="purple"> React.js and Next.js</b>
-              </i>
-            </p>
+        <Row className="g-4">
+          <Col md={7}>
+            <div className="glass-card intro-card">
+              <span className="section-eyebrow">About me</span>
+              <h3>
+                Building products with <span className="purple">clean code</span> and sharp UX
+              </h3>
+              <p>
+                I'm a Full Stack Developer with 4+ years of experience across
+                financial news platforms, ad-tech products, and cloud-based
+                simulation tools. I work mainly with{' '}
+                <span className="purple">React.js, Next.js, Node.js, and Express</span>,
+                and I'm currently building Python services with{' '}
+                <span className="purple">FastAPI</span>.
+              </p>
+              <p>
+                I care about performance: I've shipped SSR and CSR setups that
+                improved SEO and Core Web Vitals, and Redis caching that cut
+                API response times.
+              </p>
+            </div>
           </Col>
-          <Col md={4} className="myAvtar">
-            <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
-            </Tilt>
-          </Col>
-        </Row>
-        <Row>
-          <Col md={12} className="home-about-social">
-            <h1>FIND ME ON</h1>
-            <p>
-              Feel free to <span className="purple">connect </span>with me
-            </p>
-            <ul className="home-about-social-links">
-              <li className="social-icons">
+          <Col md={5}>
+            <div className="glass-card intro-card">
+              <span className="section-eyebrow">Get in touch</span>
+              <h3>Let's connect</h3>
+              <p>
+                Always happy to talk about new projects, engineering challenges,
+                or ideas worth building.
+              </p>
+              <a href={`mailto:${profile.email}`} className="social-link">
+                <AiOutlineMail /> {profile.email}
+              </a>
+              <div className="social-links">
                 <a
-                  href="https://github.com/devrajeshkumar"
+                  href={profile.socials.github}
                   target="_blank"
                   rel="noreferrer"
-                  className="icon-colour  home-social-icons"
+                  className="social-link"
                 >
-                  <AiFillGithub />
+                  <AiFillGithub /> GitHub
                 </a>
-              </li>
-              <li className="social-icons">
                 <a
-                  style={{ pointerEvents: 'none' }}
-                  href="https://twitter.com"
+                  href={profile.socials.linkedin}
                   target="_blank"
                   rel="noreferrer"
-                  className="icon-colour  home-social-icons"
+                  className="social-link"
                 >
-                  <AiOutlineTwitter />
+                  <FaLinkedinIn /> LinkedIn
                 </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://www.linkedin.com/in/rajesh-kumar-nit/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour  home-social-icons"
-                >
-                  <FaLinkedinIn />
-                </a>
-              </li>
-              <li className="social-icons">
-                <a
-                  href="https://www.instagram.com/me_rajesh_verma/"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="icon-colour home-social-icons"
-                >
-                  <AiFillInstagram />
-                </a>
-              </li>
-            </ul>
+              </div>
+            </div>
           </Col>
         </Row>
       </Container>
     </Container>
   );
 }
+
 export default Home2;

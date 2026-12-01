@@ -1,70 +1,42 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import {
-  AiFillGithub,
-  AiOutlineTwitter,
-  AiFillInstagram,
-} from 'react-icons/ai';
+import { AiFillGithub, AiOutlineMail } from 'react-icons/ai';
 import { FaLinkedinIn } from 'react-icons/fa';
+import { profile } from '../data/portfolio';
 
 function Footer() {
-  let date = new Date();
-  let year = date.getFullYear();
+  const year = new Date().getFullYear();
   return (
-    <Container fluid className="footer">
-      <Row>
-        <Col md="4" className="footer-copywright">
-          <h3>Designed and Developed by Rajesh Kumar</h3>
-        </Col>
-        <Col md="4" className="footer-copywright">
-          <h3>Copyright © {year} RK</h3>
-        </Col>
-        <Col md="4" className="footer-body">
-          <ul className="footer-icons">
-            <li className="social-icons">
-              <a
-                href="https://github.com/devrajeshkumar"
-                style={{ color: 'white' }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <AiFillGithub />
-              </a>
-            </li>
-            <li className="social-icons">
-              <a
-                style={{ pointerEvents: 'none', color: 'white' }}
-                href="#twitter"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <AiOutlineTwitter />
-              </a>
-            </li>
-            <li className="social-icons">
-              <a
-                href="https://www.linkedin.com/in/rajesh-kumar-nit/"
-                style={{ color: 'white' }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FaLinkedinIn />
-              </a>
-            </li>
-            <li className="social-icons">
-              <a
-                href="https://www.instagram.com/me_rajesh_verma/"
-                style={{ color: 'white' }}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <AiFillInstagram />
-              </a>
-            </li>
-          </ul>
-        </Col>
-      </Row>
-    </Container>
+    <footer className="site-footer">
+      <Container>
+        <Row className="align-items-center">
+          <Col md={6} className="text-center text-md-start">
+            <p className="mb-0">
+              Designed &amp; developed by <strong>{profile.name}</strong> · © {year}
+            </p>
+          </Col>
+          <Col md={6} className="text-md-end">
+            <ul className="footer-icons">
+              <li>
+                <a href={profile.socials.github} target="_blank" rel="noreferrer" aria-label="GitHub">
+                  <AiFillGithub />
+                </a>
+              </li>
+              <li>
+                <a href={profile.socials.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                  <FaLinkedinIn />
+                </a>
+              </li>
+              <li>
+                <a href={`mailto:${profile.email}`} aria-label="Email">
+                  <AiOutlineMail />
+                </a>
+              </li>
+            </ul>
+          </Col>
+        </Row>
+      </Container>
+    </footer>
   );
 }
 

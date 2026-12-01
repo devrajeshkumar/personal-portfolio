@@ -1,14 +1,16 @@
 import React from 'react';
 import Typewriter from 'typewriter-effect';
+import { profile } from '../../data/portfolio';
 
 function Type() {
   return (
     <Typewriter
       options={{
-        strings: ['Software Developer', 'Freelancer', 'MERN Stack Developer'],
+        strings: profile.roles,
         autoStart: true,
         loop: true,
-        deleteSpeed: 50,
+        deleteSpeed: 45,
+        delay: 60,
       }}
     />
   );

@@ -1,49 +1,32 @@
 import React from 'react';
-import Card from 'react-bootstrap/Card';
 import { ImPointRight } from 'react-icons/im';
+import { profile } from '../../data/portfolio';
 
 function AboutCard() {
   return (
-    <Card className="quote-card-view">
-      <Card.Body>
-        <blockquote className="blockquote mb-0">
-          <p style={{ textAlign: 'justify' }}>
-            Hi Everyone, I am <span className="purple">Rajesh Kumar </span>
-            from <span className="purple"> Firozabad, India.</span>
-            <br />
-            I am currently employed as a software developer at Times Network.
-            <br />I have completed my <span className="purple">B. Tech. </span>
-            from{' '}
-            <span className="purple">
-              National Institute of Technology, Patna
-            </span>{' '}
-            in the stream of{' '}
-            <span className="purple">
-              Eletronics & Communication Engineering
-            </span>
-            <br />
-            <br />
-            Apart from coding, some other activities that I love to do!
-          </p>
-          <ul>
-            <li className="about-activity">
-              <ImPointRight /> Playing Games
-            </li>
-            <li className="about-activity">
-              <ImPointRight /> Playing Cricket
-            </li>
-            <li className="about-activity">
-              <ImPointRight /> Travelling
-            </li>
-          </ul>
-
-          <p style={{ color: 'rgb(155 126 172)' }}>
-            "Strive to build things that make a difference!"{' '}
-          </p>
-          <footer className="blockquote-footer">Rajesh</footer>
-        </blockquote>
-      </Card.Body>
-    </Card>
+    <div className="glass-card about-card">
+      <p>
+        Hi, I'm <strong>{profile.name}</strong>, a Full Stack Developer from{' '}
+        <span className="purple">{profile.location}</span>. I'm currently building
+        cloud-based vehicle simulation tools at <strong>RSquareSoft</strong>, working with
+        Next.js, Node.js and FastAPI.
+      </p>
+      <p>
+        Before that, I spent nearly two years at <strong>Times Network</strong> building
+        SSR and CSR applications for news and automotive sites, and
+        began my career at <strong>AppBroda</strong>, where I built ad-tech tooling
+        that helps app developers monetize their apps.
+      </p>
+      <p>Outside of code, I enjoy:</p>
+      <ul className="interest-list">
+        {profile.interests.map((interest) => (
+          <li key={interest} className="chip">
+            <ImPointRight /> {interest}
+          </li>
+        ))}
+      </ul>
+      <blockquote className="quote-block mb-0">"{profile.quote}"</blockquote>
+    </div>
   );
 }
 
