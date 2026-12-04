@@ -19,17 +19,17 @@ function Home2() {
                 Building products with <span className="purple">clean code</span> and sharp UX
               </h3>
               <p>
-                I'm a Full Stack Developer with 4+ years of experience across
-                financial news platforms, ad-tech products, and cloud-based
-                simulation tools. I work mainly with{' '}
-                <span className="purple">React.js, Next.js, Node.js, and Express</span>,
-                and I'm currently building Python services with{' '}
-                <span className="purple">FastAPI</span>.
+                I'm a Full Stack Developer and Software Architect with 4+ years of
+                experience across financial news platforms, ad-tech products, and
+                cloud-native simulation platforms. I work mainly with{' '}
+                <span className="purple">React.js, Next.js, Node.js, and FastAPI</span>,
+                and I design and deliver cloud-native workflows on{' '}
+                <span className="purple">Kubernetes, Argo Workflows, and ArgoCD</span>.
               </p>
               <p>
-                I care about performance: I've shipped SSR and CSR setups that
-                improved SEO and Core Web Vitals, and Redis caching that cut
-                API response times.
+                I care about performance and reliability: I've shipped SSR and CSR
+                setups that improved SEO and Core Web Vitals, Redis caching that cut
+                API response times, and GitOps-based delivery on Azure and AWS.
               </p>
             </div>
           </Col>

@@ -11,9 +11,9 @@ export const profile = {
   email: 'rajeshkumarfzd101199@gmail.com',
   roles: [
     'Full Stack Developer',
-    'React & Next.js Engineer',
-    'Node.js & FastAPI Developer',
-    'Cloud Simulation Platforms',
+    'Software Architect',
+    'DevOps & Cloud Native Engineer',
+    'Kubernetes & GitOps Practitioner',
   ],
   socials: {
     github: 'https://github.com/devrajeshkumar',
@@ -31,17 +31,19 @@ export const stats = [
 
 export const experiences = [
   {
-    company: 'RSquareSoft | HBK World',
+    company: 'RSquareSoft | HBK',
     initials: 'RS',
     role: 'Full Stack Developer',
     duration: 'Oct 2025 - Present',
-    techStack: ['Next.js', 'Node.js', 'FastAPI', 'Python', 'REST APIs'],
+    techStack: ['Next.js', 'Node.js', 'FastAPI', 'Python', 'Kubernetes', 'Argo Workflows', 'ArgoCD', 'Azure Blob Storage', 'LakeFS'],
     highlights: [
       'Contributing to the VI-grade Simulation Platform, a cloud-based vehicle simulation platform used for vehicle testing and performance analysis.',
       'Developing and maintaining the platform with Next.js and Node.js, including REST APIs and frontend features.',
-      'Building Python-based backend services with FastAPI to generate and process simulation data for vehicle testing workflows.',
-      'Enabling users to run vehicle simulations in the cloud, reducing the need for local simulation infrastructure.',
-      'Collaborating across frontend, backend and Python services to deliver scalable and reliable features.',
+      'Building Python-based FastAPI services that generate and process simulation data for vehicle testing workflows.',
+      'Orchestrating distributed simulation workflows with Argo Workflows on Kubernetes, so large simulation jobs run in parallel in the cloud.',
+      'Managing simulation data and artifacts on Azure Blob Storage and LakeFS for versioned, reproducible datasets.',
+      'Applying GitOps practices with ArgoCD to deploy and reconcile platform services across Kubernetes environments.',
+      'Collaborating across frontend, backend, DevOps and Python services to deliver scalable, cloud-native features.',
     ],
   },
   {
@@ -156,7 +158,15 @@ export const skillGroups = [
   },
   {
     title: 'Cloud & DevOps',
-    skills: ['AWS', 'Azure', 'CI/CD', 'Git'],
+    skills: ['AWS', 'Azure', 'Azure Blob Storage', 'Kubernetes', 'Docker', 'Argo Workflows', 'ArgoCD', 'GitOps', 'CI/CD', 'Git'],
+  },
+  {
+    title: 'Data Platforms',
+    skills: ['LakeFS', 'Distributed Workflows', 'Simulation Pipelines'],
+  },
+  {
+    title: 'Architecture',
+    skills: ['System Design', 'Cloud-Native Architecture', 'Microservices', 'API Design'],
   },
   {
     title: 'Testing',

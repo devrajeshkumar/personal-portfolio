@@ -17,7 +17,7 @@ function Home() {
           <Row className="align-items-center g-5">
             <Col lg={7} className="fade-up">
               <span className="hero-badge">
-                <span className="dot" /> Full Stack Developer · {profile.location.split(',')[0]}
+                <span className="dot" /> Full Stack · DevOps · {profile.location.split(',')[0]}
               </span>
               <h1 className="hero-name">
                 Hi, I'm <span className="gradient-text">{profile.name}</span>
@@ -26,9 +26,9 @@ function Home() {
                 <Type />
               </div>
               <p className="hero-summary">
-                I build fast, scalable web applications and the services behind
-                them, from vehicle simulation platforms to content-heavy news
-                sites.
+                I build fast, scalable web applications and the cloud-native
+                platforms behind them, from distributed simulation workflows on
+                Kubernetes to content-heavy news sites.
               </p>
               <div className="hero-cta">
                 <Link to="/project" className="btn-gradient">

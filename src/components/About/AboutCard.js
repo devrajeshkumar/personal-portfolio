@@ -6,10 +6,10 @@ function AboutCard() {
   return (
     <div className="glass-card about-card">
       <p>
-        Hi, I'm <strong>{profile.name}</strong>, a Full Stack Developer from{' '}
-        <span className="purple">{profile.location}</span>. I'm currently building
-        cloud-based vehicle simulation tools at <strong>RSquareSoft</strong>, working with
-        Next.js, Node.js and FastAPI.
+        Hi, I'm <strong>{profile.name}</strong>, a Full Stack Developer and Software
+        Architect from <span className="purple">{profile.location}</span>. I'm currently
+        building cloud-native vehicle simulation tools at <strong>HBK</strong>, working with
+        Next.js, Node.js, FastAPI, Kubernetes and Argo Workflows.
       </p>
       <p>
         Before that, I spent nearly two years at <strong>Times Network</strong> building
